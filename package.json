@@ -64,7 +64,7 @@
     "cors": "2.8.5",
     "custom-error-instance": "2.1.1",
     "dependency-graph": "0.8.1",
-    "diff": "4.0.2",
+    "diff": "8.0.3",
     "diff2html": "3.0.0-master.128204d",
     "dotize": "0.3.0",
     "elasticsearch6": "npm:@elastic/elasticsearch@6",
